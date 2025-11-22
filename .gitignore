@@ -1,0 +1,57 @@
+# ======================================
+# Python & Flask Project Git Ignore
+# ======================================
+
+# Byte-compiled / cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# Environment variables
+*.env
+.env.*
+.env
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Build & distribution folders
+build/
+dist/
+*.egg-info/
+
+# Python cache
+.cache/
+pytest_cache/
+
+# Node (if any frontend)
+node_modules/
+
+# Uploaded or temporary files (if used)
+uploads/
+temp/
+tmp/
+
+# Model training files (OPTIONAL — only ignore if not needed)
+*.h5
+*.ckpt
